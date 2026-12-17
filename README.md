@@ -15,17 +15,6 @@ The framework consists of four key components:
 
 The implementation supports mini-batch training with layer-wise neighborhood sampling.
 
-## Project Structure
-
-SARGL/
-├── SARGL_model.py       # Model architecture
-├── SARGL_train.py       # Training and evaluation
-├── data/
-│   └── processed/
-│       ├── cresci-2015/
-│       └── twibot-20/
-└── experiments/         # Experimental results and checkpoints
-
 ## Requirements
 
 - Python 3.9+
